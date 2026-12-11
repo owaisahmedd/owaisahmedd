@@ -11,7 +11,7 @@
 ## 🚀 About Me
 Senior Python backend developer with **8+ years of software development experience (7+ in Python)**, building secure, scalable **fintech**, **ERP-integrated**, and **AI-powered** platforms. I build async, event-driven backends with **Django, DRF, FastAPI, Celery, and RabbitMQ**, integrate payment gateways (**Stripe, NMI, CardConnect, Authorize.Net**) with accounting systems (**QuickBooks, Xero, FreshBooks**), and build applied AI such as **RAG chatbots and real-time voice agents**. I care about clean architecture, reliable APIs, and shipping business value.
 
-- 🔭 Currently: building RAG chatbot and voice agent platforms, alongside payment automation systems
+- 🔭 Currently: building AI-powered platforms (RAG, voice agents) alongside payment automation systems
 - 🌱 Learning: new LLM, retrieval, and voice AI techniques
 - 💬 Ask me about: **Django, FastAPI, REST APIs, Celery/RabbitMQ, payment integrations, RAG**
 - 📫 Reach me: **ovaisahmed30@gmail.com**
@@ -38,14 +38,14 @@ Senior Python backend developer with **8+ years of software development experien
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" alt="Linux"/>
 </p>
 
-**Also:** Django REST Framework, Celery, WebSocket, Server-Sent Events, OAuth 2.0, ChromaDB, LLM integration (Groq, LLaMA 3.3, Mistral), Whisper, LiveKit, pytest, GitHub Actions, Jenkins, NGINX, Agile/Scrum
+**Also:** Django REST Framework, Celery, WebSocket, Server-Sent Events, OAuth 2.0, vector databases, LLM integration, speech-to-text, pytest, GitHub Actions, Jenkins, NGINX, Agile/Scrum
 
 ---
 
 ## 💼 Experience Highlights
 - **Senior Python Developer – Nexnology** (Aug 2021 – Present)
   - Built payment automation platforms (Django, DRF, MySQL, Celery, RabbitMQ, WebSocket) integrating **Stripe, NMI, CardConnect** with **QuickBooks, Xero, FreshBooks** over OAuth 2.0, cutting manual reconciliation by 50%
-  - Owned deployment of a payment platform to the Intuit Marketplace, passing security review on the first attempt (CSP, CSRF, XSS, and SQL injection hardening)
+  - Owned deployment of a payment platform to a major accounting-software marketplace, passing its security review on the first attempt (CSP, CSRF, XSS, and SQL injection hardening)
   - Designed and built a multi-tenant **RAG chatbot platform** with a real-time voice agent
 
 - **Python Developer – Forward Production** (Sep 2019 – Jul 2021)
@@ -58,22 +58,16 @@ Senior Python backend developer with **8+ years of software development experien
 
 ---
 
-## 📌 Featured Projects
-- **AskMyBio** – Multi-Tenant RAG Chatbot Platform
-  *Python, FastAPI, ChromaDB, Groq/LLaMA 3.3, LiveKit. Hybrid retrieval (vector + BM25 + RRF), cross-encoder reranking, source-cited answers, and a real-time voice agent*
-- **PayLync** – ERP Payment Automation Platform
-  *Django, DRF, Celery, RabbitMQ, WebSocket, MySQL, MongoDB, Stripe, NMI, CardConnect, Authorize.Net*
-- **UnrealPOS** – Real-time POS with QuickBooks Online Sync
-  *Django, QuickBooks API, Stripe Terminal, CardConnect Terminal, PostgreSQL*
-- **Optimus** – Advanced Payment Processing (card, ACH, split, batch, recurring)
-  *Django, DRF, Celery, RabbitMQ, MySQL, Stripe, NMI, CardConnect, WebSocket*
-
----
-
-## 📊 GitHub Stats
-![Stats](https://my-versal-repo.vercel.app/api?username=owaisahmedd&show_icons=true&theme=dark&include_all_commits=true&count_private=true&cache_seconds=60)
-
-![Top Langs](https://my-versal-repo.vercel.app/api/top-langs/?username=owaisahmedd&layout=compact&theme=dark&hide_progress=false&count_private=true&cache_seconds=60)
+## 📌 Featured Work
+*Professional work at Nexnology, described at a high level.*
+- **AI-powered chatbot platform:** multi-tenant RAG chatbot with source-cited answers and a real-time voice agent
+  *Python, FastAPI, LLM integration, vector search*
+- **ERP payment automation platform:** invoicing, recurring billing, online and in-person payments, and accounting sync
+  *Django, DRF, Celery, RabbitMQ, WebSocket*
+- **Point-of-sale system with accounting sync:** real-time sales and inventory synchronization with card terminals
+  *Django, QuickBooks API, Stripe Terminal*
+- **Payment processing platform:** card, ACH, split, batch, and recurring payments with tokenized, encrypted storage
+  *Django, DRF, Celery, RabbitMQ*
 
 ---
 
